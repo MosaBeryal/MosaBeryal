@@ -103,4 +103,17 @@ I'm **Mosa Beryal**, a **Full-Stack Software Engineer** with **4 years of profes
 
 ---
 
+## ❓ FAQ
+
+### Who is Mosa Beryal?
+Mosa Beryal is a full-stack product engineer and forward deployed engineer who builds web, mobile and desktop applications.
+
+### What projects can I hire Mosa Beryal for?
+SaaS platforms, MERN stack apps, NestJS and Spring Boot backends, React Native mobile apps, Electron.js desktop apps, AI agents and AWS cloud deployment.
+
+### How do I contact Mosa Beryal?
+Email [beryalmosa@gmail.com](mailto:beryalmosa@gmail.com) or connect on [LinkedIn](https://www.linkedin.com/in/mosa-beryal-b03233211).
+
+---
+
 <p align="center"><b>Need a full-stack, React Native, NestJS or Spring Boot developer? <a href="mailto:beryalmosa@gmail.com">Let's talk.</a></b></p>
